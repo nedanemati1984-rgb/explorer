@@ -21,9 +21,9 @@
     "@types/json-bigint": "^1.0.1",
     "@types/node": "^18",
     "eslint": "^8.57.0",
-    "highcharts": "^11.4.8",
+    "highcharts": "^11.4.9",
     "highcharts-vue": "^1.4.3",
-    "nuxt": "^3.15.1",
+    "nuxt": "^4.6.4",
     "pinia": "^3.0.3",
     "typescript": "^5.2.2",
     "uikit": "^3.21.13",
@@ -39,7 +39,7 @@
     "@vue-flow/core": "^1.41.2",
     "@vue-flow/minimap": "^1.2.0",
     "@vuepic/vue-datepicker": "^5.4.0",
-    "axios": "^1.7.7",
+    "axios": "^1.20.0",
     "sass": "~1.68.0"
   },
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
